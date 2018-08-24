@@ -22,9 +22,9 @@ Switch back to account[0] in Metamask and reload the page. This should bring you
 "Edit" - Editing store info, title/image 
 3. Go ahead and click on "More". This will say no items listed. Click on "Add item". Fill out item details and upload item image. Submit will take some time to get IPFS hash. 
 
-# Step5 Rinse and Repeat to add more stores or more items under the stores 
+### Step5 Rinse and Repeat to add more stores or more items under the stores 
 
-# Step6 Customer Purchase 
+### Step6 Customer Purchase 
 1. Switch to account[2] in MetaMask. You should be able to see all listed items. 
 2. Click on "More" to view item details and place order. 
 
